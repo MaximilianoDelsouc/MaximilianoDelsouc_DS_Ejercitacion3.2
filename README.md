@@ -1,4 +1,4 @@
-# Diseño de software - Ejercicios 3.1: Factory Method
+# Diseño de software - Ejercicios 3.2: Factory Method
 
 El código de cada uno de los ejercicios se ejecuta a través de un menú principal.
 ![Menú pricipal](capturas_pantalla/imagen11.png)
